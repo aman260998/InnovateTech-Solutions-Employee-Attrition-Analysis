@@ -1,0 +1,2 @@
+# InnovateTech-Solutions-Employee-Attrition-Analysis
+End-to-end data analysis project exploring employee attrition drivers at InnovateTech Solutions. The project involves data cleaning, EDA, feature engineering, and advanced analysis. The goal is to identify key factors influencing employee turnover and provide data-driven recommendations to improve employee retention and organizational stability.
